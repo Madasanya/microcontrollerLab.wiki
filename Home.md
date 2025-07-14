@@ -20,5 +20,6 @@ Welcome to the microcontrollerLab wiki!
 
 ### Source 
 
-https://www.ardumotive.com/how-to-drive-a-dc-motor-with-transistor.html
+https://www.ardumotive.com/how-to-drive-a-dc-motor-with-transistor.html  
+https://www.hackster.io/ingo-lohs/first-test-super-starterkit-from-elegoo-motor-3-6v-dc-5b199d
 
