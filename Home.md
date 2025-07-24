@@ -17,7 +17,7 @@ Welcome to the microcontrollerLab wiki!
 
 ### Circuit
 
-![image](https://github.com/user-attachments/assets/27090390-f1d1-4afc-95bf-001cfa8f0ce5)
+<img width="628" height="478" alt="image" src="https://github.com/user-attachments/assets/b3701709-d9c2-43d3-9fdf-8a2597fc098e" />
 
 ### Source 
 
@@ -37,6 +37,6 @@ https://www.hackster.io/ingo-lohs/first-test-super-starterkit-from-elegoo-motor-
 
 ### Circuit
 
-<img width="1242" height="955" alt="image" src="https://github.com/user-attachments/assets/92c84c3a-2061-4e82-b964-77b9c8354597" />
+<img width="621" height="478" alt="image" src="https://github.com/user-attachments/assets/92c84c3a-2061-4e82-b964-77b9c8354597" />
 
 
